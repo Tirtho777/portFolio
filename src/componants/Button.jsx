@@ -9,5 +9,5 @@ const Button = ({ text, className = "" }) => {
     </button>
   );
 };
-
+ 
 export default Button; 
