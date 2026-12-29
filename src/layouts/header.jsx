@@ -2,7 +2,7 @@ import React from "react";
 import Container from "../componants/Container";
 import Flex from "../componants/Flex";
 import Image from "../componants/Image";
-import logo from "../assets/Logo.png";
+import logo from "../assets/logo.png";
 import Button from "../componants/Button";
 
 const Header = () => {
